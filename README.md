@@ -26,7 +26,7 @@ backend development.
 | Project | Stack | Links |
 | :--- | :--- | :--- |
 | 🔖 **Bookmark Manager** | React, Express, MongoDB | [Demo](https://bookmarks.krealf.com/) · [Code](https://github.com/Krealf/bookmark-manager-infra) |
-| 📋 **Issue Tracker** | Angular, TypeScript | [Demp](https://issues.krealf.com/) · [Code](https://github.com/Krealf/issue-tracker) |
+| 📋 **Issue Tracker** | Angular, TypeScript | [Demo](https://issues.krealf.com/) · [Code](https://github.com/Krealf/issue-tracker) |
 | 🥗 **Recipe Finder** | React, Redux | [Demo](https://krealf.github.io/recipe-finder-website/) · [Code](https://github.com/Krealf/recipe-finder-website) |
 | 👨‍💻 **Interactive Resume** | HTML, CSS, JavaScript | [Demo](https://krealf.github.io/interactive-summary/) · [Code](https://github.com/Krealf/interactive-summary) |
 
