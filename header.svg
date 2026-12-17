@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="260" viewBox="0 0 1000 260">
+
+  <defs>
+    <pattern id="grid" width="32" height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32"
+            fill="none" stroke="#1b2530"/>
+    </pattern>
+
+    <radialGradient id="glow">
+      <stop stop-color="#34d399" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="260" rx="18" fill="#0d1117"/>
+  <rect width="1000" height="260" rx="18" fill="url(#grid)"/>
+  <ellipse cx="820" cy="130" rx="180" ry="130" fill="url(#glow)"/>
+
+  <g font-family="Consolas, monospace">
+    <text x="54" y="58" font-size="17" fill="#6ee7b7">
+      krealf@github
+      <tspan fill="#8b949e"> ~/portfolio $ whoami</tspan>
+    </text>
+
+    <text x="50" y="137" font-size="56"
+          font-weight="bold" fill="#f0f6fc"
+          textLength="574" lengthAdjust="spacingAndGlyphs">
+      Konstantin Uchaev
+    </text>
+
+    <rect x="638" y="92" width="5" height="52" fill="#6ee7b7">
+      <animate attributeName="opacity"
+               values="1;0;1" dur="1.2s"
+               repeatCount="indefinite"/>
+    </rect>
+
+    <text x="54" y="181" font-size="22" fill="#94a3b8">
+      Full-stack Developer
+    </text>
+
+    <text x="54" y="224" font-size="15" fill="#6ee7b7">
+      TypeScript  /  React  /  Angular  /  Node.js
+    </text>
+
+    <text x="810" y="157" font-size="78"
+          font-weight="bold" text-anchor="middle" fill="#6ee7b7">
+      &lt;/&gt;
+      <animate attributeName="opacity"
+               values=".35;.85;.35" dur="5s"
+               repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
