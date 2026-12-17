@@ -1,24 +1,37 @@
-![Krealf — пиксельный закат над горами](./krealf-sunset.svg)
+![Konstantin Uchaev](./header.svg)
 
-# Привет, я Константин 👋
+## About me
 
-Мне 20 лет. Делаю веб-приложения на TypeScript. Для интерфейсов использую React и Angular, для API — Node.js и Express.
+I'm Konstantin, a software engineering student and full-stack
+developer based in Saint Petersburg, Russia.
 
-[Написать в Telegram](https://t.me/k_uchaev) · [ko.uchaev@gmail.com](mailto:ko.uchaev@gmail.com)
+I build web applications with TypeScript, from responsive
+interfaces and REST APIs to Docker deployments on my own VPS.
 
-## Что я делаю
+Currently exploring software architecture, algorithms and
+backend development.
 
-### [Bookmark Manager](https://github.com/Krealf/bookmark-manager-infra)
+## Tech stack
 
-Сервис для тех, у кого десятки открытых вкладок. Можно найти ссылку по фрагменту описания, отфильтровать закладки по тегам и убрать прочитанное в архив.
+**Frontend**
 
-[Открыть демо ↗](https://bookmarks.krealf.com/) · [Клиент на React](https://github.com/Krealf/bookmark-manager-fe) · [API на Node.js](https://github.com/Krealf/bookmark-manager-be)
+[![Frontend](https://skillicons.dev/icons?i=html,css,sass,js,ts,react,redux,angular,vite)](https://skillicons.dev)
 
-### Ещё два проекта
+**Backend & Infrastructure**
 
-- **[Issue Tracker](https://github.com/Krealf/issue-tracker)** — канбан-доска на Angular. В каждой задаче можно составить список подзадач и отмечать выполненные.
-- **[Recipe Finder](https://github.com/Krealf/recipe-finder-website)** — поиск рецептов по названию и ингредиентам. Если времени мало, можно ограничить время приготовления.
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,docker,nginx,linux,git)](https://skillicons.dev)
 
-### Tech Stack
+## Selected projects
 
-![Skills](https://skillicons.dev/icons?i=html,css,scss,js,ts,react,redux,angular,nodejs,express,mongodb,git&perline=6)
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [Bookmark Manager](https://github.com/Krealf/bookmark-manager-infra) | Full-stack bookmark organizer with tags, search and archiving | React, Express, MongoDB |
+| [Issue Tracker](https://github.com/Krealf/issue-tracker) | Kanban board with task management and subtasks | Angular, TypeScript |
+| [Recipe Finder](https://github.com/Krealf/recipe-finder-website) | Healthy recipe discovery with ingredient and time filters | React, Redux |
+| [Interactive Resume](https://github.com/Krealf/interactive-summary) | Personal website with searchable skills and theme switching | JavaScript, CSS |
+
+## Get in touch
+
+[Telegram](https://t.me/k_uchaev) ·
+[Email](mailto:ko.uchaev@gmail.com) ·
+[Frontend Mentor](https://www.frontendmentor.io/profile/Krealf)
