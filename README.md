@@ -23,12 +23,12 @@ backend development.
 
 ## Selected projects
 
-| Project | Description | Stack |
+| Project | Stack | Links |
 | :--- | :--- | :--- |
-| [Bookmark Manager](https://github.com/Krealf/bookmark-manager-infra) | Full-stack bookmark organizer with tags, search and archiving | React, Express, MongoDB |
-| [Issue Tracker](https://github.com/Krealf/issue-tracker) | Kanban board with task management and subtasks | Angular, TypeScript |
-| [Recipe Finder](https://github.com/Krealf/recipe-finder-website) | Healthy recipe discovery with ingredient and time filters | React, Redux |
-| [Interactive Resume](https://github.com/Krealf/interactive-summary) | Personal website with searchable skills and theme switching | JavaScript, CSS |
+| 🔖 **Bookmark Manager** | React, Express, MongoDB | [Demo](https://bookmarks.krealf.com/) · [Code](https://github.com/Krealf/bookmark-manager-infra) |
+| 📋 **Issue Tracker** | Angular, TypeScript | [Code](https://github.com/Krealf/issue-tracker) |
+| 🥗 **Recipe Finder** | React, Redux | [Demo](https://krealf.github.io/recipe-finder-website/) · [Code](https://github.com/Krealf/recipe-finder-website) |
+| 👨‍💻 **Interactive Resume** | HTML, CSS, JavaScript | [Demo](https://krealf.github.io/interactive-summary/) · [Code](https://github.com/Krealf/interactive-summary) |
 
 ## Get in touch
 
