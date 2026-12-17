@@ -1,11 +1,20 @@
-<h1 align="center">Hi there, I'm <a href="https://github.com/Krealf" target="_blank">Krealf</a> 
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
-<h3 align="center">A 19-year-old programmer studying Web</h3>
+![Krealf — пиксельный закат над горами](./krealf-sunset.svg)
 
-### 📫 Как со мной связаться:
+# Привет, я Константин 👋
 
-* Email: konstantin-uchaev@mail.ru
-* Telegram: [https://t.me/k_uchaev](https://t.me/k_uchaev)
+Мне 20 лет. Делаю веб-приложения на TypeScript. Для интерфейсов использую React и Angular, для API — Node.js и Express.
 
----
+[Написать в Telegram](https://t.me/k_uchaev) · [ko.uchaev@gmail.com](mailto:ko.uchaev@gmail.com)
 
+## Что я делаю
+
+### [Bookmark Manager](https://github.com/Krealf/bookmark-manager-infra)
+
+Сервис для тех, у кого десятки открытых вкладок. Можно найти ссылку по фрагменту описания, отфильтровать закладки по тегам и убрать прочитанное в архив.
+
+[Открыть демо ↗](https://bookmarks.krealf.com/) · [Клиент на React](https://github.com/Krealf/bookmark-manager-fe) · [API на Node.js](https://github.com/Krealf/bookmark-manager-be)
+
+### Ещё два проекта
+
+- **[Issue Tracker](https://github.com/Krealf/issue-tracker)** — канбан-доска на Angular. В каждой задаче можно составить список подзадач и отмечать выполненные.
+- **[Recipe Finder](https://github.com/Krealf/recipe-finder-website)** — поиск рецептов по названию и ингредиентам. Если времени мало, можно ограничить время приготовления.
