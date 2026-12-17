@@ -18,3 +18,7 @@
 
 - **[Issue Tracker](https://github.com/Krealf/issue-tracker)** — канбан-доска на Angular. В каждой задаче можно составить список подзадач и отмечать выполненные.
 - **[Recipe Finder](https://github.com/Krealf/recipe-finder-website)** — поиск рецептов по названию и ингредиентам. Если времени мало, можно ограничить время приготовления.
+
+### Tech Stack
+
+![Skills](https://skillicons.dev/icons?i=html,css,scss,js,ts,react,redux,angular,nodejs,express,mongodb,git&perline=6)
